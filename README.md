@@ -1,5 +1,7 @@
 # @duskmoon-dev/code-engine
 
+> **This project has moved to [Duskmoon Web](https://github.com/duskmoon-dev/duskmoon-web).**
+
 [![CI](https://github.com/duskmoon-dev/code-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/duskmoon-dev/code-engine/actions/workflows/ci.yml)
 [![Test](https://github.com/duskmoon-dev/code-engine/actions/workflows/test.yml/badge.svg)](https://github.com/duskmoon-dev/code-engine/actions/workflows/test.yml)
 [![npm version](https://img.shields.io/npm/v/@duskmoon-dev/code-engine)](https://www.npmjs.com/package/@duskmoon-dev/code-engine)
